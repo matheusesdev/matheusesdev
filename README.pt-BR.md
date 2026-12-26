@@ -1,8 +1,15 @@
-# Matheus Santos
+<p><img src="./assets/capa-pt.jpg" alt="Matheus Santos, Analista de Sistemas CRM. Integrações, dados e IA. Ao lado, as marcas do Juntô, da Minha Cestinha, da Loui e do Matchly" width="100%"></p>
 
-Analista de Sistemas CRM, na Bahia. Trabalho com integrações, dados e IA, e crio aplicativos do zero até o ar.
+<p>
+<img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visitas&color=FFD43B&labelColor=12302A" alt="Contador de visitas ao perfil">
+<a href="https://github.com/search?q=author%3Amatheusesdev+type%3Apr&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Amatheusesdev%20type%3Apr&style=for-the-badge&label=pull%20requests&color=A4672A&labelColor=12302A" alt="Contador de pull requests públicos"></a>
+<a href="https://www.linkedin.com/in/matheusessantos/"><img src="https://img.shields.io/badge/LinkedIn-155D49?style=for-the-badge" alt="LinkedIn"></a>
+<a href="./README.md"><img src="https://img.shields.io/badge/English-DFFA85?style=for-the-badge" alt="English version"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/matheusessantos/) · [English](./README.md)
+Trabalho entre o negócio e o código: CRM, integrações, dados e automação com IA. Estou me formando em Sistemas de Informação, em Vitória da Conquista, na Bahia.
+
+Também crio aplicativos do zero até o ar. Começo pelo problema real e escolho a solução mais simples que funcione bem. Estes são quatro deles:
 
 <br>
 
@@ -28,8 +35,7 @@ React · Neon · leitura de etiquetas por foto com Claude<br>
 
 <br>
 
-<a href="https://loui-dev.vercel.app"><img src="./assets/loui.png" alt="loui: todo negócio tem um i sem pingo. A gente põe." width="49%"></a>
-<a href="https://github.com/matheusesdev/matchly"><img src="./assets/matchly.jpg" alt="matchly: não envie só um currículo. Envie o currículo certo." width="49%"></a>
+<a href="https://loui-dev.vercel.app"><img src="./assets/loui.jpg" alt="loui: todo negócio tem um i sem pingo. A gente põe." width="100%"></a>
 
 ### Loui
 
@@ -37,6 +43,10 @@ Sites, sistemas, automações e integrações sob medida para empresas.
 
 JavaScript sem framework · Vercel Functions · Redis<br>
 [Visitar o site](https://loui-dev.vercel.app)
+
+<br>
+
+<a href="https://github.com/matheusesdev/matchly"><img src="./assets/matchly.jpg" alt="matchly: não envie só um currículo. Envie o currículo certo." width="100%"></a>
 
 ### Matchly
 
@@ -49,4 +59,7 @@ React · TypeScript · Supabase · Gemini<br>
 
 ---
 
-**No dia a dia:** TypeScript, Python, React, Next.js, FastAPI, PostgreSQL, Supabase, n8n, Docker e Vercel.
+**Web:** TypeScript, JavaScript, React, Next.js e Tailwind CSS<br>
+**Dados e back-end:** Python, FastAPI, PostgreSQL e Supabase<br>
+**IA e automação:** Claude, OpenAI, Gemini, MCP e n8n<br>
+**Publicação:** Docker, GitHub Actions, Vercel e Railway

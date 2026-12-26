@@ -1,10 +1,10 @@
-<p><img src="./assets/capa-pt.jpg" alt="Matheus Santos, Analista de Sistemas CRM. Integrações, dados e IA. Ao lado, as marcas do Juntô, da Minha Cestinha, da Loui e do Matchly" width="100%"></p>
+<p><img src="./assets/capa-pt.jpg" alt="Matheus Santos, Analista de Sistemas CRM. Integrações, dados e IA. Ao lado, barras no ritmo do M da marca" width="100%"></p>
 
 <p>
-<img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visitas&color=FFD43B&labelColor=12302A" alt="Contador de visitas ao perfil">
-<a href="https://github.com/search?q=author%3Amatheusesdev+type%3Apr&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Amatheusesdev%20type%3Apr&style=for-the-badge&label=pull%20requests&color=A4672A&labelColor=12302A" alt="Contador de pull requests públicos"></a>
-<a href="https://www.linkedin.com/in/matheusessantos/"><img src="https://img.shields.io/badge/LinkedIn-155D49?style=for-the-badge" alt="LinkedIn"></a>
-<a href="./README.en.md"><img src="https://img.shields.io/badge/English-DFFA85?style=for-the-badge" alt="English version"></a>
+<img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visitas&color=FF4F24&labelColor=1D1F26" alt="Contador de visitas ao perfil">
+<a href="https://github.com/search?q=author%3Amatheusesdev+type%3Apr&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Amatheusesdev%20type%3Apr&style=for-the-badge&label=pull%20requests&color=FF4F24&labelColor=1D1F26" alt="Contador de pull requests públicos"></a>
+<a href="https://www.linkedin.com/in/matheusessantos/"><img src="https://img.shields.io/badge/LinkedIn-343843?style=for-the-badge" alt="LinkedIn"></a>
+<a href="./README.en.md"><img src="https://img.shields.io/badge/English-343843?style=for-the-badge" alt="English version"></a>
 </p>
 
 Trabalho entre o negócio e o código: CRM, integrações, dados e automação com IA. Estou me formando em Sistemas de Informação, em Vitória da Conquista, na Bahia.

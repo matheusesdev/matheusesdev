@@ -1,31 +1,65 @@
-<div align="center">
+<p><img src="./assets/capa-en.jpg" alt="Matheus Santos, CRM Systems Analyst. Integrations, data and AI. Beside it, the marks of Juntô, Minha Cestinha, Loui and Matchly" width="100%"></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/header-en.svg"><img src="./assets/terminal/light/header-en.svg" alt="Matheus Santos. CRM Systems Analyst, Data &amp; AI — Bahia, Brazil. CRM workflows · API integrations · Data analysis · AI automation" width="100%"></picture>
+<p>
+<img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visits&color=FFD43B&labelColor=12302A" alt="Profile visit counter">
+<a href="https://github.com/search?q=author%3Amatheusesdev+type%3Apr&type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3Amatheusesdev%20type%3Apr&style=for-the-badge&label=pull%20requests&color=A4672A&labelColor=12302A" alt="Public pull request counter"></a>
+<a href="https://www.linkedin.com/in/matheusessantos/"><img src="https://img.shields.io/badge/LinkedIn-155D49?style=for-the-badge" alt="LinkedIn"></a>
+<a href="./README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-DFFA85?style=for-the-badge" alt="Versão em português"></a>
+</p>
 
-<a href="https://www.linkedin.com/in/matheusessantos/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square"><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square" alt="Linkedin"></picture></a>
-<a href="https://github.com/matheusesdev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GITHUB-0d1117?style=flat-square&logo=github&logoColor=ffffff"><img src="https://img.shields.io/badge/GITHUB-ffffff?style=flat-square&logo=github&logoColor=000000" alt="Github"></picture></a>
-<a href="https://matchly-blue.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MATCHLY-0d1117?style=flat-square&logo=vercel&logoColor=ffffff"><img src="https://img.shields.io/badge/MATCHLY-ffffff?style=flat-square&logo=vercel&logoColor=000000" alt="Matchly"></picture></a>
-<a href="./README.pt-BR.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTUGU%C3%8AS-0d1117?style=flat-square"><img src="https://img.shields.io/badge/PORTUGU%C3%8AS-ffffff?style=flat-square" alt="Português"></picture></a>
+I work between business and code: CRM, integrations, data and AI automation. I'm completing a degree in Information Systems in Vitória da Conquista, Bahia, Brazil.
 
-</div>
+I also build apps from scratch to production. I start from the real problem and pick the simplest solution that works well. Here are four of them:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/s1-en.svg"><img src="./assets/terminal/light/s1-en.svg" alt="01 WHOAMI" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/whoami-en.svg"><img src="./assets/terminal/light/whoami-en.svg" alt="Information Systems undergraduate. CRM Systems Analyst. Working between business processes and software: CRM, APIs, data and automation. I start from the real problem and pick the simplest solution that works reliably." width="100%"></picture>
+<br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/s2-en.svg"><img src="./assets/terminal/light/s2-en.svg" alt="02 PROJECTS" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/p0-en.svg"><img src="./assets/terminal/light/p0-en.svg" alt="LOUI. Custom technology services: websites, automations, integrations, and AI and IT consulting. HTML · CSS · JavaScript — in development" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/p1-en.svg"><img src="./assets/terminal/light/p1-en.svg" alt="LUMI. AI sales agent for real estate that helps independent agents qualify and organize leads. Next.js · TypeScript · PostgreSQL · Prisma — in development" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/p2-en.svg"><img src="./assets/terminal/light/p2-en.svg" alt="CRM DISTRIBUTION PLATFORM. Private application that distributes commercial analyses and supports CRM workflows. FastAPI · React · Supabase — internal" width="100%"></picture>
-<a href="https://github.com/matheusesdev/matchly"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/p3-en.svg"><img src="./assets/terminal/light/p3-en.svg" alt="MATCHLY ↗. TypeScript application evolving through iterative product and interface work. TypeScript · React · Vercel — in development" width="100%"></picture></a>
-<a href="https://github.com/matheusesdev/mecaniQA-salvador"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/p4-en.svg"><img src="./assets/terminal/light/p4-en.svg" alt="MECANIQA ↗. Time-series analysis and leakage-safe forecasting, with reproducible infrastructure. Python · Jupyter · scikit-learn · Docker — academic" width="100%"></picture></a>
+<a href="https://github.com/matheusesdev/junto"><img src="./assets/junto.jpg" alt="Juntô: saving money became a contest. Three app screens: the monthly score, the couple's jar and a gold trophy" width="100%"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/s3-en.svg"><img src="./assets/terminal/light/s3-en.svg" alt="03 TELEMETRY" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/telemetry-en.svg"><img src="./assets/terminal/light/telemetry-en.svg" alt="5 public repositories, 232 contributions, 1 year, 36 pull requests" width="100%"></picture>
+### Juntô
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/s4-en.svg"><img src="./assets/terminal/light/s4-en.svg" alt="04 THE ROUTE" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/route-en.svg"><img src="./assets/terminal/light/route-en.svg" alt="2023-09: joined GitHub. 2026-08: Matchly. 2026-08: MecaniQA. NOW: building" width="100%"></picture>
+An app that turns saving money into a contest between couples. Every amount saved becomes a ball in a 3D jar and counts toward the monthly score.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/s5-en.svg"><img src="./assets/terminal/light/s5-en.svg" alt="05 STACK" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/stack-en.svg"><img src="./assets/terminal/light/stack-en.svg" alt="LANGUAGES: TypeScript · JavaScript · Python. WEB: React · Next.js · React Native · Tailwind CSS. BACKEND: FastAPI · REST APIs · Webhooks. DATA: PostgreSQL · Prisma · Supabase · Jupyter · scikit-learn. AI: Claude · OpenAI · Gemini · MCP. AUTOMATION: n8n · GitHub Actions · CRM workflows. DEPLOY: Docker · Vercel · Railway." width="100%"></picture>
+Next.js · TypeScript · Postgres · Three.js<br>
+[See the project and video](https://github.com/matheusesdev/junto)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal/dark/footer-en.svg"><img src="./assets/terminal/light/footer-en.svg" alt="STATUS — BUILDING THE NEXT INTEGRATION. Real problems first, AI as a copilot" width="100%"></picture>
+<br>
+
+<a href="https://minha-cestinha.vercel.app"><img src="./assets/cestinha.jpg" alt="Minha Cestinha: your grocery total, before the checkout. The mascot next to the basket and monthly spending screens" width="100%"></a>
+
+### Minha Cestinha
+
+Your grocery total before you reach the checkout. It scans barcodes, tracks your budget and shows which prices went up or down.
+
+React · Neon · price tag photo reading with Claude<br>
+[Open the app](https://minha-cestinha.vercel.app), no sign-in needed (in Portuguese)
+
+<br>
+
+<a href="https://loui-dev.vercel.app"><img src="./assets/loui.jpg" alt="loui: every business has an i missing its dot. We add it." width="100%"></a>
+
+### Loui
+
+Custom websites, systems, automations and integrations for businesses.
+
+Framework-free JavaScript · Vercel Functions · Redis<br>
+[Visit the site](https://loui-dev.vercel.app)
+
+<br>
+
+<a href="https://github.com/matheusesdev/matchly"><img src="./assets/matchly.jpg" alt="matchly: don't just send a résumé. Send the right one." width="100%"></a>
+
+### Matchly
+
+Compares a résumé with a job post, points out the gaps and creates a tailored version, showing where each claim came from. In invite-only testing.
+
+React · TypeScript · Supabase · Gemini<br>
+[See the project](https://github.com/matheusesdev/matchly)
+
+<br>
+
+---
+
+**Web:** TypeScript, JavaScript, React, Next.js and Tailwind CSS<br>
+**Data and back end:** Python, FastAPI, PostgreSQL and Supabase<br>
+**AI and automation:** Claude, OpenAI, Gemini, MCP and n8n<br>
+**Deployment:** Docker, GitHub Actions, Vercel and Railway

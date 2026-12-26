@@ -1,4 +1,4 @@
-<p><img src="./assets/capa-en.jpg" alt="Matheus Santos, Systems Analyst. Integrations, data and AI. Beside it, bars that follow the M of the logo" width="100%"></p>
+<p><img src="./assets/matheus-santos-en.jpg" alt="Matheus Santos, Systems Analyst. Integrations, data and AI. Beside it, bars that follow the M of the logo" width="100%"></p>
 
 <p>
 <img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visits&color=FF4F24&labelColor=1D1F26" alt="Profile visit counter">
@@ -7,7 +7,7 @@
 <a href="./README.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-343843?style=for-the-badge" alt="Versão em português"></a>
 </p>
 
-I work between business and code: CRM, integrations, data and AI automation. I'm completing a degree in Information Systems in Vitória da Conquista, Bahia, Brazil.
+I work between business and code: integrations, data and AI automation. I'm completing a degree in Information Systems in Vitória da Conquista, Bahia, Brazil.
 
 I also build apps from scratch to production. I start from the real problem and pick the simplest solution that works well. Here are four of them:
 

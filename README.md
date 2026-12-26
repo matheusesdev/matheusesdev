@@ -1,4 +1,4 @@
-<p><img src="./assets/capa-pt.jpg" alt="Matheus Santos, Analista de Sistemas. Integrações, dados e IA. Ao lado, barras no ritmo do M da marca" width="100%"></p>
+<p><img src="./assets/matheus-santos-pt.jpg" alt="Matheus Santos, Analista de Sistemas. Integrações, dados e IA. Ao lado, barras no ritmo do M da marca" width="100%"></p>
 
 <p>
 <img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visitas&color=FF4F24&labelColor=1D1F26" alt="Contador de visitas ao perfil">
@@ -7,7 +7,7 @@
 <a href="./README.en.md"><img src="https://img.shields.io/badge/English-343843?style=for-the-badge" alt="English version"></a>
 </p>
 
-Trabalho entre o negócio e o código: CRM, integrações, dados e automação com IA. Estou me formando em Sistemas de Informação, em Vitória da Conquista, na Bahia.
+Trabalho entre o negócio e o código: integrações, dados e automação com IA. Estou me formando em Sistemas de Informação, em Vitória da Conquista, na Bahia.
 
 Também crio aplicativos do zero até o ar. Começo pelo problema real e escolho a solução mais simples que funcione bem. Estes são quatro deles:
 

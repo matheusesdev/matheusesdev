@@ -1,4 +1,4 @@
-<p><img src="./assets/capa-en.jpg" alt="Matheus Santos, CRM Systems Analyst. Integrations, data and AI. Beside it, bars that follow the M of the logo" width="100%"></p>
+<p><img src="./assets/capa-en.jpg" alt="Matheus Santos, Systems Analyst. Integrations, data and AI. Beside it, bars that follow the M of the logo" width="100%"></p>
 
 <p>
 <img src="https://hits.sh/github.com/matheusesdev.svg?style=for-the-badge&label=visits&color=FF4F24&labelColor=1D1F26" alt="Profile visit counter">
